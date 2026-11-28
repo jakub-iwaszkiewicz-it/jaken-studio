@@ -4,7 +4,7 @@ Four flagship source previews are published; four additional projects are deferr
 
 | Project | Priority | Status | Repository |
 | --- | --- | --- | --- |
-| [CS2 Player Integrity Hub](../projects/cs2-integrity-hub.md) | Flagship | Published source preview; macOS build verified | [Source](https://github.com/jakub-iwaszkiewicz-it/cs2-integrity-hub) |
+| [CS2 Player Integrity Hub](../projects/cs2-integrity-hub.md) | Flagship | Published v0.6.0 source; 99/99 Main CI; public demo not deployed | [Source](https://github.com/jakub-iwaszkiewicz-it/cs2-integrity-hub) |
 | [Java Quest](../projects/java-quest.md) | Flagship | Published source preview; macOS build verified | [Source](https://github.com/jakub-iwaszkiewicz-it/java-quest) |
 | [Study Hub](../projects/study-hub.md) | Flagship | Published source preview; macOS build verified | [Source](https://github.com/jakub-iwaszkiewicz-it/study-hub) |
 | [AI Deployment Assistant](../projects/ai-deployment-assistant.md) | Flagship | Published source preview; macOS build verified | [Source](https://github.com/jakub-iwaszkiewicz-it/ai-deployment-assistant) |
