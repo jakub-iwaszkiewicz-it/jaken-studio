@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-11-28",
+  "kind": "documentation-catalog",
+  "projects": [
+    {
+      "id": "cs2-integrity-hub",
+      "title": "CS2 Player Integrity Hub",
+      "tier": "Flagship",
+      "status": "Source reviewed; release blocked",
+      "technology": "Next.js, TypeScript, REST APIs, Docker",
+      "documentation": "projects/cs2-integrity-hub.md",
+      "plannedRepository": "cs2-integrity-hub",
+      "applicationPublished": false,
+      "runtimeVerified": false
+    },
+    {
+      "id": "java-quest",
+      "title": "Java Quest",
+      "tier": "Flagship",
+      "status": "Source reviewed; validation pending",
+      "technology": "React, TypeScript, Vite, Express, Gemini API",
+      "documentation": "projects/java-quest.md",
+      "plannedRepository": "java-quest",
+      "applicationPublished": false,
+      "runtimeVerified": false
+    },
+    {
+      "id": "study-hub",
+      "title": "Study Hub (PJATK prototype)",
+      "tier": "Flagship",
+      "status": "Source reviewed; content clearance pending",
+      "technology": "Next.js, TypeScript, KaTeX, JSZip",
+      "documentation": "projects/study-hub.md",
+      "plannedRepository": "study-hub",
+      "applicationPublished": false,
+      "runtimeVerified": false
+    },
+    {
+      "id": "ai-deployment-assistant",
+      "title": "AI Deployment Assistant",
+      "tier": "Flagship",
+      "status": "Source reviewed; security work pending",
+      "technology": "React, TypeScript, Vite, Express, Gemini API, webhooks",
+      "documentation": "projects/ai-deployment-assistant.md",
+      "plannedRepository": "ai-deployment-assistant",
+      "applicationPublished": false,
+      "runtimeVerified": false
+    },
+    {
+      "id": "discord-management",
+      "title": "Discord Management Platform",
+      "tier": "Deferred",
+      "status": "Blocked: security and provenance",
+      "technology": "Node.js, Discord.js, Express, React, TypeScript, PM2 (historical)",
+      "documentation": "projects/discord-management.md",
+      "plannedRepository": null,
+      "applicationPublished": false,
+      "runtimeVerified": false
+    },
+    {
+      "id": "budget-planner",
+      "title": "Budget Planner",
+      "tier": "Deferred",
+      "status": "Source reviewed; anonymization pending",
+      "technology": "React, Vite, TypeScript, Recharts, browser storage, PWA",
+      "documentation": "projects/budget-planner.md",
+      "plannedRepository": null,
+      "applicationPublished": false,
+      "runtimeVerified": false
+    },
+    {
+      "id": "squadaudit-cs2",
+      "title": "SquadAudit CS2",
+      "tier": "Consolidation candidate",
+      "status": "Source reviewed; independent release deferred",
+      "technology": "React, TypeScript, Zustand, Recharts",
+      "documentation": "projects/squadaudit-cs2.md",
+      "plannedRepository": null,
+      "applicationPublished": false,
+      "runtimeVerified": false
+    },
+    {
+      "id": "physio-ai",
+      "title": "Physio AI",
+      "tier": "Research",
+      "status": "Research prototype; public release deferred",
+      "technology": "React, TypeScript, Express, Zod, Gemini API",
+      "documentation": "projects/physio-ai.md",
+      "plannedRepository": null,
+      "applicationPublished": false,
+      "runtimeVerified": false
+    }
+  ]
+}

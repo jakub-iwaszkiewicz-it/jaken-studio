@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+<title id="title">JAKEN STUDIO</title><desc id="desc">Technology. Systems. Intelligence. Application portfolio.</desc>
+<rect width="1000" height="240" rx="14" fill="#0B1018"/>
+<path d="M0 195H1000M760 0V240M800 0V240M840 0V240M880 0V240M920 0V240M960 0V240M760 40H1000M760 80H1000M760 120H1000M760 160H1000M760 200H1000" stroke="#80B9FF" opacity=".1"/>
+<path d="M760 60H850V100H960M800 180H880V140H960" fill="none" stroke="#80B9FF" stroke-width="2" opacity=".65"/>
+<circle cx="760" cy="60" r="4" fill="#80B9FF"/><circle cx="960" cy="100" r="4" fill="#80B9FF"/><circle cx="800" cy="180" r="4" fill="#80B9FF"/>
+<text x="48" y="52" fill="#80B9FF" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">JAKEN / 04</text>
+<text x="48" y="119" fill="#F2F6FC" font-family="Arial,sans-serif" font-size="57" font-weight="700" letter-spacing="3">JAKEN STUDIO</text>
+<text x="50" y="155" fill="#80B9FF" font-family="Arial,sans-serif" font-size="23">Technology. Systems. Intelligence.</text>
+<text x="50" y="219" fill="#B7C7DA" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">APPLICATION CATALOG  /  AI-ASSISTED PROTOTYPES</text></svg>
