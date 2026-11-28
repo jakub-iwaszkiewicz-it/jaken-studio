@@ -6,7 +6,7 @@ JAKEN STUDIO, JAKEN CORE and four flagship source previews are published. See [c
 
 ## Remaining work
 
-1. Resolve dependencies and verify full builds locally.
+1. Completed: lock dependencies, verify clean installs, full type checks and builds on macOS (67/67 tests, zero npm findings).
 2. Run browser, HTTP and applicable integration checks with synthetic inputs.
 3. Review dependency security, third-party provenance and deployment boundaries.
 4. Record evidence against exact commits and update the catalog.

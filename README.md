@@ -8,14 +8,14 @@ A curated catalog of AI-assisted web application prototypes, interactive digital
 
 ## Project catalog
 
-This repository is a documentation hub. It does not contain the application source code, a running service or live demonstrations. Four applications have published source previews in separate repositories. Full builds and end-to-end runtime verification remain pending. Other projects remain deferred.
+This repository is a documentation hub. It does not contain the application source code, a running service or live demonstrations. Four applications have published source previews in separate repositories. All four builds and full type checks passed on macOS; end-to-end runtime verification remains pending. Other projects remain deferred.
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [CS2 Player Integrity Hub](projects/cs2-integrity-hub.md) | Next.js, TypeScript, REST APIs, Docker | [Published source preview](https://github.com/jakub-iwaszkiewicz-it/cs2-integrity-hub); build pending |
-| [Java Quest](projects/java-quest.md) | React, TypeScript, Vite, Express, Gemini API | [Published source preview](https://github.com/jakub-iwaszkiewicz-it/java-quest); build pending |
-| [Study Hub](projects/study-hub.md) | Next.js, TypeScript, KaTeX, JSZip | [Published source preview](https://github.com/jakub-iwaszkiewicz-it/study-hub); build pending |
-| [AI Deployment Assistant](projects/ai-deployment-assistant.md) | React, TypeScript, Vite, Express, optional Gemini API | [Published source preview](https://github.com/jakub-iwaszkiewicz-it/ai-deployment-assistant); build pending |
+| [CS2 Player Integrity Hub](projects/cs2-integrity-hub.md) | Next.js, TypeScript, REST APIs, Docker | [Published source preview](https://github.com/jakub-iwaszkiewicz-it/cs2-integrity-hub); macOS build verified |
+| [Java Quest](projects/java-quest.md) | React, TypeScript, Vite, Express, Gemini API | [Published source preview](https://github.com/jakub-iwaszkiewicz-it/java-quest); macOS build verified |
+| [Study Hub](projects/study-hub.md) | Next.js, TypeScript, KaTeX, JSZip | [Published source preview](https://github.com/jakub-iwaszkiewicz-it/study-hub); macOS build verified |
+| [AI Deployment Assistant](projects/ai-deployment-assistant.md) | React, TypeScript, Vite, Express, optional Gemini API | [Published source preview](https://github.com/jakub-iwaszkiewicz-it/ai-deployment-assistant); macOS build verified |
 | [Discord Management Platform](projects/discord-management.md) | Node.js, Discord.js, Express, React, TypeScript, PM2 (historical) | Blocked: security and provenance |
 | [Budget Planner](projects/budget-planner.md) | React, Vite, TypeScript, Recharts, browser storage, PWA | Source reviewed; anonymization pending |
 | [SquadAudit CS2](projects/squadaudit-cs2.md) | React, TypeScript, Zustand, Recharts | Source reviewed; independent release deferred |

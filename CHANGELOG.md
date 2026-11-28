@@ -14,3 +14,8 @@
 - Kept all application source and original archives out of this public catalog.
 
 This is a documentation milestone, not a tagged software release.
+
+## 2026-11-28 - Local validation update
+
+- Linked the four dependency-lock and macOS validation commits: 67/67 tests, four clean installs, full type checks and production builds; zero npm audit findings at validation time.
+- Browser, HTTP and live provider verification remain pending.
