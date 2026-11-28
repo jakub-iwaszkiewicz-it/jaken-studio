@@ -8,11 +8,11 @@ A curated catalog of AI-assisted web application prototypes, interactive digital
 
 ## Project catalog
 
-This repository is a documentation hub. It does not contain the application source code, a running service or live demonstrations. Four applications have published source previews in separate repositories. All four builds and full type checks passed on macOS; end-to-end runtime verification remains pending. Other projects remain deferred.
+This repository is a documentation hub. It does not contain the application source code, a running service or live demonstrations. Four applications have published source previews in separate repositories. All four builds and full type checks passed on macOS at the initial source-preview checkpoint. CS2 v0.6.0 subsequently passed synthetic sandbox browser E2E and offline HTTP checks; browser runtime verification remains pending for the other three applications. Other projects remain deferred.
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [CS2 Player Integrity Hub](projects/cs2-integrity-hub.md) | Next.js, TypeScript, REST APIs, Docker | [Published source preview](https://github.com/jakub-iwaszkiewicz-it/cs2-integrity-hub); macOS build verified |
+| [CS2 Player Integrity Hub](projects/cs2-integrity-hub.md) | Next.js, TypeScript, REST APIs, Docker | [Published v0.6.0 source](https://github.com/jakub-iwaszkiewicz-it/cs2-integrity-hub); [99/99 Main CI](https://github.com/jakub-iwaszkiewicz-it/cs2-integrity-hub/actions/runs/46181182310); public demo not deployed |
 | [Java Quest](projects/java-quest.md) | React, TypeScript, Vite, Express, Gemini API | [Published source preview](https://github.com/jakub-iwaszkiewicz-it/java-quest); macOS build verified |
 | [Study Hub](projects/study-hub.md) | Next.js, TypeScript, KaTeX, JSZip | [Published source preview](https://github.com/jakub-iwaszkiewicz-it/study-hub); macOS build verified |
 | [AI Deployment Assistant](projects/ai-deployment-assistant.md) | React, TypeScript, Vite, Express, optional Gemini API | [Published source preview](https://github.com/jakub-iwaszkiewicz-it/ai-deployment-assistant); macOS build verified |
@@ -23,7 +23,7 @@ This repository is a documentation hub. It does not contain the application sour
 
 ## Selected direction
 
-Four flagship source previews are published: AI Deployment Assistant, CS2 Player Integrity Hub, Java Quest and Study Hub. Their recorded suites total 67 passing checks; see the [validation records](docs/validation.md). This is not proof of production readiness. Other projects remain deferred.
+Four flagship source previews are published: AI Deployment Assistant, CS2 Player Integrity Hub, Java Quest and Study Hub. The initial source-preview snapshot recorded 67 passing checks. CS2 v0.6.0 subsequently passed 99/99 Main CI executions (71 unit/regression and 28 Chromium/WebKit executions across 14 E2E cases per browser); see the [validation records](docs/validation.md). This is not proof of production readiness. Other projects remain deferred.
 
 <img src="assets/portfolio-map.svg" alt="Portfolio catalog showing four flagship applications and four deferred or research projects" width="900">
 
