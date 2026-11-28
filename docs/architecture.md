@@ -2,7 +2,7 @@
 
 ![Portfolio map](../assets/portfolio-map.svg)
 
-JAKEN STUDIO is a catalog, not a monorepo or a shared runtime. Each application is an independent candidate with its own dependencies, build lifecycle and release criteria.
+JAKEN STUDIO is a catalog, not a monorepo or a shared runtime. Each application is an independent project with its own dependencies, build lifecycle and release criteria.
 
 ## Application patterns
 
@@ -25,4 +25,4 @@ These are reviewed architectural patterns, not verified deployment topologies.
 
 ## Repository boundaries
 
-JAKEN NODE documents infrastructure, JAKEN OPTIMIZE covers endpoint work, JAKEN DIAGNOSTICS covers support cases, and STUDIO catalogs applications. JAKEN CORE is planned to document AI workflows and knowledge management. None of these relationships imply live service integration.
+JAKEN NODE documents infrastructure, JAKEN OPTIMIZE covers endpoint work, JAKEN DIAGNOSTICS covers support cases, and STUDIO catalogs applications. JAKEN CORE documents AI workflows and knowledge management. None of these relationships imply live service integration.

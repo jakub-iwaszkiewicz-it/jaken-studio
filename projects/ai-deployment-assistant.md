@@ -3,28 +3,19 @@
 | Field | Value |
 | --- | --- |
 | Priority | Flagship |
-| Status | Source reviewed; security work pending |
-| Technology | React, TypeScript, Vite, Express, Gemini API, webhooks |
-| Separate repository | `ai-deployment-assistant` (planned, not linked) |
+| Status | Published source preview; build pending |
+| Technology | React, TypeScript, Vite, Express, optional Gemini API |
+| Repository | [ai-deployment-assistant](https://github.com/jakub-iwaszkiewicz-it/ai-deployment-assistant) |
+| Version | 0.1.0 (source preview) |
 
-## Purpose
+## Scope and evidence
 
-Prototype conversational lead qualification and structured handoff for AI implementation inquiries.
+Validated six-step qualification, explicit simulated handoff, no live webhook delivery. Optional AI advice disabled by default.
 
-## Reviewed architecture
+[Validation record: 12 passing checks](https://github.com/jakub-iwaszkiewicz-it/ai-deployment-assistant/blob/6948d55c86db64f73a55e6174407df7a5c38ac71/docs/testing.md). Evidence applies to commit `6948d55c86db64f73a55e6174407df7a5c38ac71`.
 
-Browser-based conversation interface, server-side AI request handling and optional webhook delivery.
+## Remaining gates
 
-## Known limitations
-
-Not a production CRM. A real webhook must never be called from a public demonstration without authorization; no live integration is verified.
-
-## Publication gates
-
-Remove webhook URL logging; validate payloads; add rate limiting and appropriate access control; keep secrets server-side; default to mock delivery; test error handling and build.
-
-## Evidence status
-
-Archived source was reviewed during portfolio inventory. This page is a technical overview, not a running demo, test report or claim of production readiness. Build, type-check, integration and runtime outcomes remain unverified in this catalog.
+Resolve dependencies, run full application type checks and production build, verify browser and HTTP flows, review dependencies and deployment security. Live integrations are unverified where applicable. No production readiness is claimed. This is not a production CRM; handoff is simulated.
 
 [Return to catalog](../README.md)

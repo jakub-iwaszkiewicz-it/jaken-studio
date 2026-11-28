@@ -1,30 +1,21 @@
-# Study Hub (PJATK prototype)
+# Study Hub
 
 | Field | Value |
 | --- | --- |
 | Priority | Flagship |
-| Status | Source reviewed; content clearance pending |
+| Status | Published source preview; build pending |
 | Technology | Next.js, TypeScript, KaTeX, JSZip |
-| Separate repository | `study-hub` (planned, not linked) |
+| Repository | [study-hub](https://github.com/jakub-iwaszkiewicz-it/study-hub) |
+| Version | 0.1.0 (source preview) |
 
-## Purpose
+## Scope and evidence
 
-Provide a structured learning and exam-preparation environment.
+Original demo questions and notes; restricted demo ZIP import and progress validation. Local tutor replaces external AI.
 
-## Reviewed architecture
+[Validation record: 20 passing checks](https://github.com/jakub-iwaszkiewicz-it/study-hub/blob/36d08f3c90550235645744cb052719f62363a11e/docs/validation.md). Evidence applies to commit `36d08f3c90550235645744cb052719f62363a11e`.
 
-Question bank, study engine, archive importer, learning diagnostics and AI tutor. The archive includes a study-engine test file.
+## Remaining gates
 
-## Known limitations
-
-Independent student prototype, not an official university product. Original course materials are not cleared for public redistribution. Existing tests are not evidence of passing tests.
-
-## Publication gates
-
-Remove institutional materials and embedded archives; supply original sample questions; restrict archive sizes and validate paths/content; run existing and additional tests, type checks and production build.
-
-## Evidence status
-
-Archived source was reviewed during portfolio inventory. This page is a technical overview, not a running demo, test report or claim of production readiness. Build, type-check, integration and runtime outcomes remain unverified in this catalog.
+Resolve dependencies, run full application type checks and production build, verify browser and HTTP flows, review dependencies and deployment security. Live integrations are unverified where applicable. No production readiness is claimed. Independent student prototype, not an official university product; no institutional materials are included.
 
 [Return to catalog](../README.md)

@@ -8,14 +8,14 @@ A curated catalog of AI-assisted web application prototypes, interactive digital
 
 ## Project catalog
 
-This repository is a documentation hub. It does not contain the application source code, a running service or live demonstrations. The applications listed below are archived prototypes awaiting individual publication gates.
+This repository is a documentation hub. It does not contain the application source code, a running service or live demonstrations. Four applications have published source previews in separate repositories. Full builds and end-to-end runtime verification remain pending. Other projects remain deferred.
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [CS2 Player Integrity Hub](projects/cs2-integrity-hub.md) | Next.js, TypeScript, REST APIs, Docker | Source reviewed; release blocked |
-| [Java Quest](projects/java-quest.md) | React, TypeScript, Vite, Express, Gemini API | Source reviewed; validation pending |
-| [Study Hub (PJATK prototype)](projects/study-hub.md) | Next.js, TypeScript, KaTeX, JSZip | Source reviewed; content clearance pending |
-| [AI Deployment Assistant](projects/ai-deployment-assistant.md) | React, TypeScript, Vite, Express, Gemini API, webhooks | Source reviewed; security work pending |
+| [CS2 Player Integrity Hub](projects/cs2-integrity-hub.md) | Next.js, TypeScript, REST APIs, Docker | [Published source preview](https://github.com/jakub-iwaszkiewicz-it/cs2-integrity-hub); build pending |
+| [Java Quest](projects/java-quest.md) | React, TypeScript, Vite, Express, Gemini API | [Published source preview](https://github.com/jakub-iwaszkiewicz-it/java-quest); build pending |
+| [Study Hub](projects/study-hub.md) | Next.js, TypeScript, KaTeX, JSZip | [Published source preview](https://github.com/jakub-iwaszkiewicz-it/study-hub); build pending |
+| [AI Deployment Assistant](projects/ai-deployment-assistant.md) | React, TypeScript, Vite, Express, optional Gemini API | [Published source preview](https://github.com/jakub-iwaszkiewicz-it/ai-deployment-assistant); build pending |
 | [Discord Management Platform](projects/discord-management.md) | Node.js, Discord.js, Express, React, TypeScript, PM2 (historical) | Blocked: security and provenance |
 | [Budget Planner](projects/budget-planner.md) | React, Vite, TypeScript, Recharts, browser storage, PWA | Source reviewed; anonymization pending |
 | [SquadAudit CS2](projects/squadaudit-cs2.md) | React, TypeScript, Zustand, Recharts | Source reviewed; independent release deferred |
@@ -23,7 +23,7 @@ This repository is a documentation hub. It does not contain the application sour
 
 ## Selected direction
 
-Four applications are prioritized for separate repositories: AI Deployment Assistant, CS2 Player Integrity Hub, Java Quest and Study Hub. Other projects are deferred, consolidated or retained as research prototypes. No planned repository is represented as published.
+Four flagship source previews are published: AI Deployment Assistant, CS2 Player Integrity Hub, Java Quest and Study Hub. Their recorded suites total 67 passing checks; see the [validation records](docs/validation.md). This is not proof of production readiness. Other projects remain deferred.
 
 <img src="assets/portfolio-map.svg" alt="Portfolio catalog showing four flagship applications and four deferred or research projects" width="900">
 
@@ -44,10 +44,10 @@ Four applications are prioritized for separate repositories: AI Deployment Assis
 | [JAKEN NODE](https://github.com/jakub-iwaszkiewicz-it/jaken-node) | Self-hosted infrastructure |
 | [JAKEN OPTIMIZE](https://github.com/jakub-iwaszkiewicz-it/jaken-optimize) | Windows endpoint auditing and optimization |
 | [JAKEN DIAGNOSTICS](https://github.com/jakub-iwaszkiewicz-it/jaken-diagnostics) | Technical support and troubleshooting case studies |
-| JAKEN CORE (planned) | AI workflows and knowledge architecture |
+| [JAKEN CORE](https://github.com/jakub-iwaszkiewicz-it/jaken-core) | AI workflows and knowledge architecture |
 
 ## Evidence and authorship
 
-Projects were developed with substantial AI assistance. This catalog distinguishes reviewed source, intended capabilities and verified behavior. It does not assert independent authorship of every line, completed production deployment, external API availability or passing runtime tests. External components retain their own attribution and licensing requirements.
+Projects were developed with substantial AI assistance. This catalog distinguishes reviewed source, intended capabilities and verified behavior. It does not assert independent authorship of every line, completed production deployment, external API availability or complete runtime verification. External components retain their own attribution and licensing requirements.
 
 Last catalog review: 2026-11-28. See [CHANGELOG](CHANGELOG.md).

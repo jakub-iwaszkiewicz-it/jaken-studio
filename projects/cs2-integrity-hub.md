@@ -3,28 +3,19 @@
 | Field | Value |
 | --- | --- |
 | Priority | Flagship |
-| Status | Source reviewed; release blocked |
+| Status | Published source preview; build pending |
 | Technology | Next.js, TypeScript, REST APIs, Docker |
-| Separate repository | `cs2-integrity-hub` (planned, not linked) |
+| Repository | [cs2-integrity-hub](https://github.com/jakub-iwaszkiewicz-it/cs2-integrity-hub) |
+| Version | 0.5.2 (source preview) |
 
-## Purpose
+## Scope and evidence
 
-Consolidate player statistics across providers while recording provenance and avoiding duplicate evidence.
+Source lineage, normalization and aggregation tests; live providers disabled by default. Version metadata reconciled.
 
-## Reviewed architecture
+[Validation record: 15 passing checks](https://github.com/jakub-iwaszkiewicz-it/cs2-integrity-hub/blob/14ffa92c1c6562767b326ce849191e242e5b68ba/docs/VALIDATION.md). Evidence applies to commit `14ffa92c1c6562767b326ce849191e242e5b68ba`.
 
-Provider adapters, identity resolution, normalization, source-lineage tracking and dashboard. The reviewed archive labelled v0.5.1 is the candidate baseline; its package metadata reports 0.5.0.
+## Remaining gates
 
-## Known limitations
-
-API coverage and credentials are unverified. Integrity indicators are heuristics, not proof of cheating; unavailable metrics must remain unavailable. Demo parsing is not a supported live feature.
-
-## Publication gates
-
-Rotate credentials where applicable; remove personal identifiers and local configuration; reconcile version metadata; test normalization, provenance, duplicate sources and missing data; run type checks and production build; verify provider terms.
-
-## Evidence status
-
-Archived source was reviewed during portfolio inventory. This page is a technical overview, not a running demo, test report or claim of production readiness. Build, type-check, integration and runtime outcomes remain unverified in this catalog.
+Resolve dependencies, run full application type checks and production build, verify browser and HTTP flows, review dependencies and deployment security. Live integrations are unverified where applicable. No production readiness is claimed. Heuristic scores are not proof of misconduct; DEM parsing is not implemented.
 
 [Return to catalog](../README.md)
