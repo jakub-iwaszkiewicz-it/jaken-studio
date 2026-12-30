@@ -2,6 +2,8 @@
 
 # JAKEN STUDIO
 
+I define the problems these tools should solve, try out prototypes and review results. AI generated much of the implementation. The frameworks listed here describe the projects, while I am learning programming fundamentals in Java.
+
 A curated catalog of AI-assisted web application prototypes, interactive digital tools, API integrations and deployment experiments by Jakub Iwaszkiewicz.
 
 **Portfolio focus:** entry-level IT support, infrastructure, troubleshooting and practical software development. JAKEN is a personal portfolio identity, not a company or a hosted platform.
